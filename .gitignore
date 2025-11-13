@@ -1,0 +1,7 @@
+node_modules/
+screenshot.png
+*.png
+.DS_Store
+.env
+*.log
+
